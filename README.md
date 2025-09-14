@@ -63,7 +63,7 @@ Power BI: For data modeling, analysis, and visualization.
 # 🚀 How to Use
 #### Clone the repository:
 
-git clone [https://github.com/your-username/hospitality-data-analysis.git](https://github.com/your-username/hospitality-data-analysis.git)
+git clone [https://github.com/Omdalvi070205/Hospitality-Data-Analysis---Power-BI-Dashboard.git](https://github.com/Omdalvi070205/Hospitality-Data-Analysis---Power-BI-Dashboard.git)
 
 #### Open the file:
 
